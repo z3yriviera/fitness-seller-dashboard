@@ -1,0 +1,45 @@
+.custom-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--card-bg) !important;
+  padding: 0 30px;
+  height: 64px;
+  box-shadow: 0 2px 8px rgba(255, 128, 171, 0.2);
+}
+
+.logo {
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.nav-menu {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  background: transparent !important;
+  border-bottom: none !important;
+}
+
+.nav-menu .ant-menu-item-selected a {
+  color: var(--primary-color) !important;
+  font-weight: 600;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.theme-btn,
+.user-btn {
+  color: var(--primary-color);
+}
+
+.dark .custom-header {
+  background-color: #2a2236 !important;
+  box-shadow: 0 2px 8px rgba(255, 182, 193, 0.25);
+}

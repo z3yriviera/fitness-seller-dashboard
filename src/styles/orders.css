@@ -1,0 +1,44 @@
+.orders-page {
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+.orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.orders-header h2 {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.orders-chart-card,
+.orders-table-card {
+  background-color: var(--card-bg) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 15px rgba(255, 128, 171, 0.15);
+  margin-bottom: 24px;
+}
+
+.ant-table-thead > tr > th {
+  background-color: #fff0f5 !important;
+  color: #333 !important;
+}
+
+.orders-page.dark .orders-chart-card,
+.orders-page.dark .orders-table-card {
+  background-color: #2a2236 !important;
+  box-shadow: 0 4px 15px rgba(255, 182, 193, 0.2);
+}
+
+.orders-page.dark .ant-table-thead > tr > th {
+  background-color: #3a2e48 !important;
+  color: #fff !important;
+}
+
+.orders-page.dark .orders-header h2 {
+  color: #ffb6c1;
+}

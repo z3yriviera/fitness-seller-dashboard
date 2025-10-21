@@ -1,0 +1,31 @@
+.analytics-page {
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+.analytics-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.analytics-header h2 {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.chart-card {
+  background-color: var(--card-bg) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 15px rgba(255, 128, 171, 0.15);
+}
+
+.analytics-page.dark .chart-card {
+  background-color: #2a2236 !important;
+  box-shadow: 0 4px 15px rgba(255, 182, 193, 0.2);
+}
+
+.analytics-page.dark .analytics-header h2 {
+  color: #ffb6c1;
+}
